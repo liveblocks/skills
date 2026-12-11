@@ -9,5 +9,13 @@
   "bracketSameLine": false,
   "trailingComma": "es5",
   "proseWrap": "always",
-  "printWidth": 80
+  "printWidth": 80,
+  "overrides": [
+    {
+      "files": "skills/*/SKILL.md",
+      "options": {
+        "proseWrap": "preserve"
+      }
+    }
+  ]
 }

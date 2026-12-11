@@ -19,9 +19,8 @@ const liveblocks = new Liveblocks({
   secret: "sk_prod_xxxxxxxxxxxxxxxxxxxxxxxx",
 });
 
-const webhookHandler = new WebhookHandler(
-  process.env.LIVEBLOCKS_WEBHOOK_SECRET_KEY as string
-);
+// Your webhook secret key, load it from a server-side environment variable
+const webhookHandler = new WebhookHandler("YOUR_WEBHOOK_SECRET_KEY");
 
 export async function POST(request: Request) {
   const body = await request.json();

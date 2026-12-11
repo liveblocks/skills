@@ -14,7 +14,8 @@ for this and do standard
 import { Liveblocks } from "@liveblocks/node";
 
 const liveblocks = new Liveblocks({
-  secret: process.env.LIVEBLOCKS_SECRET_KEY!,
+  // Your secret key, load it from a server-side environment variable
+  secret: "sk_prod_xxxxxxxxxxxxxxxxxxxxxxxx",
 });
 
 export function fetchRoom(roomId: string) {

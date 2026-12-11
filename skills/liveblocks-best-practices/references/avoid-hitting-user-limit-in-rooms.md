@@ -43,7 +43,8 @@ Here's an example using Storage.
 import { Liveblocks } from "@liveblocks/node";
 
 const liveblocks = new Liveblocks({
-  secret: process.env.LIVEBLOCKS_SECRET_KEY!,
+  // Your secret key, load it from a server-side environment variable
+  secret: "sk_prod_xxxxxxxxxxxxxxxxxxxxxxxx",
 });
 
 async function Page() {
